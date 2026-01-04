@@ -1,11 +1,10 @@
-<div align="center">
+# LogoStudio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+LogoStudio is a professional AI-driven branding engine. It allows users to generate high-fidelity logo concepts based on detailed brand visions and mission statements.
 
-  <h1>Built with AI Studio</h2>
+## Key Capabilities
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+- **Intelligent Logo Synthesis**: Generates unique brand marks based on textual descriptions.
+- **Flexible Aspect Ratios**: Tailor concepts for social media, print, or web.
+- **Design History**: Keep track of multiple variations in a sleek, persistent gallery.
+- **Pro Preview**: View designs in a high-quality fullscreen lightbox.
